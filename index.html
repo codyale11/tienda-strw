@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASFALTO CLUB | Streetwear inspirado en Los Ángeles</title>
+<meta name="description" content="Camisetas oversized, hoodies, cargos, sneakers y gorras. Precios en colones. Pedidos por WhatsApp.">
+<meta name="theme-color" content="#0c0c0c">
+<meta property="og:title" content="ASFALTO CLUB">
+<meta property="og:description" content="Streetwear de concreto, skate y hip-hop.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#shop">Saltar al catálogo</a>
+<div class="bar"><div class="mq"><span>Drop 04 ya en la web ✕ Pedidos por WhatsApp ✕ Precios en colones ✕ Hecho para la calle ✕</span></div></div>
+<header class="nav">
+<button class="ic burger" id="bm" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">MENÚ</button>
+<a class="logo" href="#top">ASFALTO<b>CLUB</b></a>
+<nav class="links" aria-label="Principal"><a href="#drop">Drop</a><a href="#shop">Tienda</a><a href="#cols">Colecciones</a><a href="#look">Lookbook</a><a href="#marca">Marca</a></nav>
+<input id="q" type="search" placeholder="Buscar" aria-label="Buscar productos">
+<button class="ic" data-drawer="fav" aria-label="Favoritos">♥ <i id="fc">0</i></button>
+<button class="ic" data-drawer="cart" aria-label="Bolsa">BOLSA <i id="cc">0</i></button>
+</header>
+<nav id="menu" aria-label="Menú móvil"><a href="#drop">Drop</a><a href="#shop">Tienda</a><a href="#cols">Colecciones</a><a href="#look">Lookbook</a><a href="#marca">Marca</a><a href="#contacto">Contacto</a></nav>
+
+<main id="top">
+<section class="hero">
+<p class="kick">Los Ángeles → San José · Drop 04</p>
+<h1><span>Calle</span><span class="o">Concreto</span><span class="r">Y ruido</span></h1>
+<p class="sub">Piezas oversized para skate, conciertos y asfalto. Cortes pesados, tallas amplias, cero ruido de más.</p>
+<a class="btn" href="#drop">Ver el drop</a>
+<div class="slab" aria-hidden="true"><img data-ph="LA / CR|Cemento" data-v="1" alt="" width="400" height="500"></div>
+</section>
+<div class="bar big"><div class="mq"><span>Skate ✕ Hip-hop ✕ Underground ✕ Concreto ✕ Oversized ✕</span></div></div>
+
+<section id="drop" class="sec">
+<div class="head"><h2>Latest drop</h2><a href="#shop">Ver todo</a></div>
+<div class="drop" id="dg"></div>
+</section>
+
+<section id="shop" class="sec">
+<div class="head"><h2>Catálogo</h2><p id="cnt" aria-live="polite"></p></div>
+<div id="flt" class="flt"></div>
+<div class="grid" id="pg"></div>
+</section>
+
+<section id="cols" class="sec">
+<div class="head"><h2>Colecciones</h2></div>
+<div class="cols">
+<a class="col reveal" href="#shop" data-c="Hoodies"><img data-ph="HEAVY|Negro" alt="Colección Heavy" width="400" height="500" loading="lazy"><h3>Heavy</h3></a>
+<a class="col reveal" href="#shop" data-c="Cargos"><img data-ph="UTILITY|Cemento" data-v="1" alt="Colección Utility" width="400" height="500" loading="lazy"><h3>Utility</h3></a>
+<a class="col reveal" href="#shop" data-c="Sneakers"><img data-ph="PAVEMENT|Rojo" data-v="2" alt="Colección Pavement" width="400" height="500" loading="lazy"><h3>Pavement</h3></a>
+</div>
+</section>
+
+<section id="look" class="sec">
+<div class="head"><h2>Lookbook</h2><p>Calle, luz dura, concreto.</p></div>
+<div class="look">
+<figure class="reveal"><img data-ph="LOOK 01|Negro" alt="Lookbook 1" width="400" height="500" loading="lazy"><figcaption>Venice tee + Alameda cargo</figcaption></figure>
+<figure class="reveal"><img data-ph="LOOK 02|Hueso" data-v="1" alt="Lookbook 2" width="400" height="500" loading="lazy"><figcaption>Crenshaw hoodie</figcaption></figure>
+<figure class="reveal"><img data-ph="LOOK 03|Rojo" data-v="2" alt="Lookbook 3" width="400" height="500" loading="lazy"><figcaption>Trucker + Pier</figcaption></figure>
+<figure class="reveal"><img data-ph="LOOK 04|Cemento" alt="Lookbook 4" width="400" height="500" loading="lazy"><figcaption>Sunset hoodie</figcaption></figure>
+</div>
+</section>
+
+<section id="marca" class="sec brand">
+<h2>Hecho en la calle, no en un estudio</h2>
+<div>
+<p>ASFALTO CLUB nace de una idea: la cultura skate y hip-hop de Los Ángeles se vive igual en una esquina de San José. Prendas pesadas, siluetas amplias y gráficos directos.</p>
+<ul><li>Siluetas oversized</li><li>Paleta de concreto</li><li>Diseño sin adornos</li></ul>
+</div>
+</section>
+</main>
+
+<footer id="contacto" class="foot">
+<h2>Hablemos</h2>
+<p><a data-wa href="#">Escríbenos por WhatsApp</a> · <a href="mailto:hola@asfaltoclub.example">hola@asfaltoclub.example</a></p>
+<p class="soc"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></p>
+<small>© 2026 ASFALTO CLUB. Disponibilidad, precio final y pago se confirman por WhatsApp.</small>
+</footer>
+
+<aside id="dr" aria-label="Panel lateral" inert>
+<div class="tabs"><button data-tab="cart">Bolsa</button><button data-tab="fav">Favoritos</button><button data-close aria-label="Cerrar panel">✕</button></div>
+<div id="dl"></div><div id="df"></div>
+</aside>
+<div id="ov" data-close></div>
+<dialog id="pm" aria-label="Detalle de producto"></dialog>
+</body>
+</html>
